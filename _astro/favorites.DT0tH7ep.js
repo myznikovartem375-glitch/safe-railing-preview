@@ -1,0 +1,1 @@
+var e=new Map;function t(){document.dispatchEvent(new CustomEvent(`sr:favorites`,{detail:n()}))}function n(){return Array.from(e.values())}function r(n){let r=!e.has(n.id);return r?e.set(n.id,n):e.delete(n.id),t(),r}function i(n){e.delete(n)&&t()}export{i as n,r,n as t};
